@@ -1,0 +1,93 @@
+body{
+background-color: #e0cdd2;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background-color: #ae99c8;
+    padding: 10px;
+    text-align: center;
+}
+nav{
+    background-color: #b58181;
+    margin: 0;
+    padding: 0;
+}
+nav a{
+    color: #011917;
+    padding: 16px 18px;
+    text-decoration: none;
+}
+nav a:hover{
+    background-color: #f1f1f1;
+    color: #333333;
+}
+main{
+    color: #290e4d;
+    padding: 30px 60px;
+    margin-bottom: 50px;
+    padding: 10px;
+    text-align:center;
+}
+footer{
+    background-color: #ad8e8e;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+img{
+    border-radius: 40px;
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px;
+}
+  
+
+table, th, td {
+  border-collapse: 10px;
+}
+th, td {
+  border: 1px solid rgb(37, 37, 194);
+  border-radius: 5px;
+  background-color: #c985a6;
+  text-align: center;
+}
+.formulario{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #4c0db8;
+    border-radius: 20px;
+    background-color: #a991c9;
+}
+
+input {
+    width: 97%;
+    padding: 8px;
+    margin-top: 5px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
